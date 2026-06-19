@@ -1,0 +1,6 @@
+{
+  "name": "NoteFlow",
+  "description": "An elegant, interactive pocket synthesizer and piano visualizer with scrollable octaves, adjustable custom key sizing, and polyphonic note-flow ripples.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

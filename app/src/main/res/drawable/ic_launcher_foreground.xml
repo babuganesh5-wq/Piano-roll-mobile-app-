@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Keyboard plate wrapper -->
+    <path
+        android:pathData="M34,36h40v36h-40z"
+        android:fillColor="#1AFFFFFF" />
+
+    <!-- Left White Key -->
+    <path
+        android:pathData="M36,38h16v32h-16z"
+        android:fillColor="#EDF2F4" />
+
+    <!-- Right White Key -->
+    <path
+        android:pathData="M56,38h16v32h-16z"
+        android:fillColor="#EDF2F4" />
+
+    <!-- Center Black Key -->
+    <path
+        android:pathData="M49,38h10v20h-10z"
+        android:fillColor="#1E2024" />
+
+    <!-- Note Flow stream weaving across -->
+    <path
+        android:pathData="M26,58 Q54,20 82,54"
+        android:strokeWidth="4"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="26"
+                android:startY="39"
+                android:endX="82"
+                android:endY="39"
+                android:type="linear">
+                <item android:color="#FF00E5FF" android:offset="0.0" />
+                <item android:color="#FFFF4081" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Beaming glowing Note head (fully compliant path syntax approximation for circle) -->
+    <path
+        android:pathData="M 76,54 a 6,6 0 1,0 12,0 a 6,6 0 1,0 -12,0"
+        android:fillColor="#FFFF4081" />
+</vector>
